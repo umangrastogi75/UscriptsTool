@@ -24,6 +24,8 @@ Install-Module VMware.PowerCLI -Scope CurrentUser
 
 Install and launch the interface from this folder:
 
+*********** ADD .VENV BEFORE LAUNCHING APP **********
+
 ```powershell
 python -m pip install -r requirements.txt
 python -m streamlit run app.py --server.address localhost
