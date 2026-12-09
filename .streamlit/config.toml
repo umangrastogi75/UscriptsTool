@@ -1,0 +1,22 @@
+[theme]
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#2355B5"
+backgroundColor = "#F5F8FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172B48"
+
+[theme.light.sidebar]
+backgroundColor = "#E8F0FB"
+secondaryBackgroundColor = "#FFFFFF"
+
+[theme.dark]
+primaryColor = "#8CB4FF"
+backgroundColor = "#141B26"
+secondaryBackgroundColor = "#202D3E"
+textColor = "#E3EAF4"
+
+[theme.dark.sidebar]
+backgroundColor = "#192333"
+secondaryBackgroundColor = "#27374D"
